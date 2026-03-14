@@ -1,0 +1,15 @@
+# Don't include Go source in npm package
+# (binaries are already in skills/pi-agent-id/bin/)
+cmd/
+crypto/
+storage/
+utils/
+wallet/
+*.go
+go.mod
+go.sum
+Makefile
+build.sh
+.git/
+.gitignore
+node_modules/

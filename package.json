@@ -1,0 +1,30 @@
+{
+  "name": "pi-agent-id",
+  "version": "1.0.0",
+  "description": "Ethereum wallet management tool for pi agent system - HD wallets, secure key storage, and transaction signing",
+  "main": "index.js",
+  "keywords": ["pi-package", "pi-skill", "ethereum", "wallet", "crypto", "agent"],
+  "author": "Seyi Akin (@DrOlu_)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drolu/pi-agent-id.git"
+  },
+  "bugs": {
+    "url": "https://github.com/drolu/pi-agent-id/issues"
+  },
+  "homepage": "https://github.com/drolu/pi-agent-id#readme",
+  "pi": {
+    "skills": ["./skills"],
+    "image": "https://raw.githubusercontent.com/drolu/pi-agent-id/main/assets/screenshot.png"
+  },
+  "files": [
+    "skills/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

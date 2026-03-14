@@ -1,5 +1,5 @@
 {
-  "name": "pi-agent-id",
+  "name": "@hyperspaceng/pi-agent-id",
   "version": "1.0.0",
   "description": "Ethereum wallet management tool for pi agent system - HD wallets, secure key storage, and transaction signing",
   "main": "index.js",
